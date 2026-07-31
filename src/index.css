@@ -1,0 +1,45 @@
+ @import "tailwindcss";
+ 
+
+ @font-face {
+    font-family: 'roboto';
+    src: url('assets/fonts/Roboto_Condensed-ExtraBold.ttf');
+    font-weight:  800;
+ }
+
+  @font-face {
+    font-family: 'roboto';
+    src: url('assets/fonts/Roboto_Condensed-Bold.ttf');
+    font-weight:  700;
+ }
+ 
+
+  @font-face {
+    font-family: 'roboto';
+    src: url('assets/fonts/Roboto_Condensed-Medium.ttf');
+    font-weight:  500;
+ }
+ 
+
+  @font-face {
+    font-family: 'roboto';
+    src: url('assets/fonts/Roboto_Condensed-Regular.ttf');
+    font-weight:  400;
+ }
+ 
+  @font-face {
+    font-family: 'yellowtail';
+    src: url('assets/fonts/Yellowtail-Regular.ttf');
+    font-weight:  400;
+ }
+ 
+ .font-roboto{
+    font-family: "roboto";
+ }
+
+ .font-yellowtail{
+    font-family: "yellowtail";
+ }
+
+
+ 
